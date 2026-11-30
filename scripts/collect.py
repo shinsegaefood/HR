@@ -20,14 +20,27 @@ NOTES = {}   # 출처별 부가 안내 (예: 개정이유 일부 실패)
 
 
 # ───────────────────────── 공통 ─────────────────────────
-RETRY_WAITS = (5, 20)   # 일시 장애(타임아웃·DNS·연결거부) 때 다시 시도하기 전 기다리는 초
+RETRY_WAITS = (5, 20, 60)   # 일시 장애(타임아웃·DNS·연결거부·점검 화면) 때 다시 시도하기 전 기다리는 초
+
+
+class NotJSON(Exception):
+    """JSON 대신 화면(점검 안내 페이지 등)이 온 경우 — 잠시 뒤 다시 시도할 만한 오류"""
+
+
+def mask(msg):
+    """오류 문구에 인증키가 섞여 나와도 화면·로그에 남지 않게 *** 로 가림"""
+    msg = str(msg)
+    for k in ("LAW_OC", "ASSEMBLY_KEY", "NAVER_ID", "NAVER_SECRET"):
+        if os.environ.get(k):
+            msg = msg.replace(os.environ[k], "***")
+    return msg
 
 
 def _transient(e):
     """잠깐 기다리면 풀릴 수 있는 오류인지 (4xx 같은 요청 자체 오류는 재시도하지 않음)"""
     if isinstance(e, urllib.error.HTTPError):
         return e.code >= 500 or e.code == 429
-    return isinstance(e, (urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError))
+    return isinstance(e, (NotJSON, urllib.error.URLError, socket.timeout, TimeoutError, ConnectionError))
 
 
 def http_json(url, headers=None, timeout=30):
@@ -35,11 +48,15 @@ def http_json(url, headers=None, timeout=30):
     for n in range(len(RETRY_WAITS) + 1):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read().decode("utf-8"))
+                body = r.read().decode("utf-8", "replace")
+            try:
+                return json.loads(body)
+            except ValueError:
+                raise NotJSON("JSON이 아닌 응답(점검 안내 페이지 등): " + clean(body)[:60])
         except Exception as e:
             if n >= len(RETRY_WAITS) or not _transient(e):
                 raise
-            print(f"[재시도 {n + 1}] {type(e).__name__}: {e}", file=sys.stderr)
+            print(f"[재시도 {n + 1}] {type(e).__name__}: {mask(e)}", file=sys.stderr)
             time.sleep(RETRY_WAITS[n])
 
 
@@ -227,7 +244,7 @@ def fill_reasons(oc, out, existing, note_key, upcoming=False):
                 it["reason"] = law_reason(oc, it["mst"])
         except Exception as e:
             reason_fail += 1
-            print(f"[개정이유] {it['title']}: {e}", file=sys.stderr)
+            print(f"[개정이유] {it['title']}: {mask(e)}", file=sys.stderr)
     if reason_fail:
         print(f"[개정이유] {reason_fail}건 실패", file=sys.stderr)
     NOTES[note_key] = f"개정이유 {reason_fail}건 실패" if reason_fail else ""
@@ -248,7 +265,10 @@ def collect_upcoming_laws(oc, existing=None):
             if not seq or not eff or eff < TODAY.isoformat():
                 continue
             # 한 개정본이 조문별로 시행일이 여러 개일 수 있음 → 첫 시행일은 law:{seq}, 나머지는 @시행일
-            iid = f"law:{seq}" if f"law:{seq}" not in seen else f"law:{seq}@{eff}"
+            # 단, 같은 번호가 이미 '현행 법령'으로 저장돼 있으면 첫 시행일도 @시행일로 (그냥 두면 기존 항목에 묻혀 버려짐)
+            base = f"law:{seq}"
+            cur = base in existing and not existing[base][1].get("upcoming")
+            iid = base if (base not in seen and not cur) else f"{base}@{eff}"
             if iid in seen:
                 continue
             seen.add(iid)
@@ -264,6 +284,12 @@ def collect_upcoming_laws(oc, existing=None):
     return out
 
 
+def admrul_excluded(title):
+    """고시 제목에 제외어(별도정원·통계작성·요양급여 등 실무 무관)가 있으면 True"""
+    t = norm(title)
+    return any(norm(w) in t for w in CFG.get("admrul_exclude", []))
+
+
 def collect_admrules(oc):
     """고시·훈령·예규(행정규칙): 최저임금 고시, 출산전후휴가 급여 상한액 고시, 보험료율 고시 등
     법령이 아니라서 target=law 로는 안 잡히던 것. 최근 1년 안에 발령된 것만 저장."""
@@ -274,7 +300,7 @@ def collect_admrules(oc):
             seq = r.get("행정규칙일련번호") or r.get("행정규칙ID")
             title = clean(r.get("행정규칙명"))
             d = ymd(r.get("발령일자"))
-            if not seq or not title or (d and d < since):
+            if not seq or not title or (d and d < since) or admrul_excluded(title):
                 continue
             kind = clean(r.get("행정규칙종류")) or "고시"
             rev = clean(r.get("제개정구분명"))
@@ -381,11 +407,13 @@ def save(new_items, existing):
         added += 1
 
     # 뉴스 정리: 보관기간 초과분 + 필터 기준에 안 맞는 기존 기사 (필터를 바꾸면 과거분도 같이 정리됨)
+    # 고시도 제외어(admrul_exclude)에 걸리는 기존 저장분은 같이 정리
     cutoff = (TODAY - datetime.timedelta(days=CFG["news_keep_days"])).isoformat()
     for fname in list(months):
         months[fname] = {k: v for k, v in months[fname].items()
                          if not (v["cat"] == "news" and
-                                 (v["collected"] < cutoff or not news_ok(v["title"], v["source"])))}
+                                 (v["collected"] < cutoff or not news_ok(v["title"], v["source"])))
+                         and not (v["id"].startswith("admrul:") and admrul_excluded(v["title"]))}
         path = os.path.join(DATA, fname)
         rows = sorted(months[fname].values(), key=lambda x: (x["collected"], x["date"]), reverse=True)
         json.dump(rows, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -422,7 +450,7 @@ def main():
             if NOTES.get(name):
                 status[name] += f" · {NOTES[name]}"
         except Exception as e:  # 한 출처 실패가 전체를 멈추지 않게
-            msg = str(e)
+            msg = mask(e)
             if "403" in msg:
                 msg = "403 접근 거부 (IP 미등록일 수 있음)"
             status[name] = "실패: " + msg[:120]
