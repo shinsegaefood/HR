@@ -1575,20 +1575,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_6FDB4432486A477284595713485084",
-"cat": "bill",
-"title": "고용보험법 일부개정법률안",
-"date": "2026-10-02",
-"source": "김정호의원 등 12인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_6FDB4432486A477284595713485084&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_65359F7D6D1A4AEE93D47956593EA4",
 "cat": "bill",
 "title": "근로자퇴직급여 보장법 일부개정법률안",
@@ -1651,20 +1637,6 @@
 "date": "2026-10-02",
 "source": "안호영의원 등 14인",
 "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B96EEFCC4B0547469F2E40DB229F81&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_615FAE08011845AFB2722ED41383D9",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-10-02",
-"source": "김정호의원 등 12인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_615FAE08011845AFB2722ED41383D9&ageFrom=22&ageTo=22",
 "summary": "소관: 기후에너지환경노동위원회",
 "effDate": "",
 "stage": "위원회 심사",
@@ -1774,20 +1746,6 @@
 "stage": "위원회 심사",
 "stageChanged": false,
 "tool": "휴직급여검증",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_M2M6U0T8T2R1S1R1R4Z8X2Y8W2X2V2",
-"cat": "bill",
-"title": "고용보험법 일부개정법률안",
-"date": "2026-09-09",
-"source": "정동만의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_M2M6U0T8T2R1S1R1R4Z8X2Y8W2X2V2&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증, 4대보험 차액",
 "collected": "2026-10-28"
 },
 {
@@ -1912,20 +1870,6 @@
 "summary": "소관: 보건복지위원회",
 "effDate": "",
 "stage": "본회의 대안반영폐기",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_T2S6T0R8P2Q5Y1Z7X5X3V0U6V8C6D3",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-08-26",
-"source": "김태선의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_T2S6T0R8P2Q5Y1Z7X5X3V0U6V8C6D3&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
 "stageChanged": false,
 "tool": "4대보험 차액",
 "collected": "2026-10-28"
@@ -2216,20 +2160,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_D2E6Z0A7Y2X3X1W1W1E1F4D8B6C0A3",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-07-28",
-"source": "김주영의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2E6Z0A7Y2X3X1W1W1E1F4D8B6C0A3&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_F2F6N0O7M2K1L1K9K1S1S0R3P7Q1O2",
 "cat": "bill",
 "title": "근로기준법 일부개정법률안",
@@ -2497,20 +2427,6 @@
 "stage": "위원회 심사",
 "stageChanged": false,
 "tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_O2O6W0X2V1W0U1U0T2P2P2N0O0M8N7",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2026-06-26",
-"source": "박성민의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_O2O6W0X2V1W0U1U0T2P2P2N0O0M8N7&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증",
 "collected": "2026-10-28"
 },
 {
@@ -2928,20 +2844,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_R2S6Q0Q4P1X7X1W0W3V2V0T1C9C7B9",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-04-17",
-"source": "김정호의원 등 13인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_R2S6Q0Q4P1X7X1W0W3V2V0T1C9C7B9&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_P2N6O0W4U1V4T1U5S0T4B0Z3A0Y9Z7",
 "cat": "bill",
 "title": "국민건강보험법 일부개정법률안",
@@ -3033,20 +2935,6 @@
 "source": "박준태의원 등 13인",
 "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_J2I6I0G4P0P3N1O7M2N7M0H6I1G0H3&ageFrom=22&ageTo=22",
 "summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_G2E6F0E3D3Y1X1Y4W0V9D2E4C7B5Z8",
-"cat": "bill",
-"title": "산업재해보상보험법 일부개정법률안",
-"date": "2026-04-07",
-"source": "김주영의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_G2E6F0E3D3Y1X1Y4W0V9D2E4C7B5Z8&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
 "effDate": "",
 "stage": "위원회 심사",
 "stageChanged": false,
@@ -5451,20 +5339,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_K2J5J1H0G1G3C1D0B3B3A2B8Z8Z3H3",
-"cat": "bill",
-"title": "산업재해보상보험법 일부개정법률안",
-"date": "2025-10-15",
-"source": "이용우의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_K2J5J1H0G1G3C1D0B3B3A2B8Z8Z3H3&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_O2M5N1U0V1T3U0T9R2R0N4O4M0N8L6",
 "cat": "bill",
 "title": "근로자퇴직급여 보장법 일부개정법률안",
@@ -5541,20 +5415,6 @@
 "date": "2025-10-13",
 "source": "이용우의원 등 10인",
 "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2C5C1K0K1J3K1I0I3H3H0D1B7C1A1&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_H2F5G1E0D1D3L1M0K3L0J1H4I7D3F7",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2025-10-13",
-"source": "이용우의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_H2F5G1E0D1D3L1M0K3L0J1H4I7D3F7&ageFrom=22&ageTo=22",
 "summary": "소관: 기후에너지환경노동위원회",
 "effDate": "",
 "stage": "위원회 심사",
@@ -7866,20 +7726,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_V2U5A0Z3Y1X7A1G5F5E0A5X7X0F5E4",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2025-04-04",
-"source": "임호선의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_V2U5A0Z3Y1X7A1G5F5E0A5X7X0F5E4&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_W2U5U0D1D2B0C1B3Z3Z9V5V4U9V4T2",
 "cat": "bill",
 "title": "국민건강보험법 일부개정법률안",
@@ -8217,20 +8063,6 @@
 "stage": "위원회 심사",
 "stageChanged": false,
 "tool": "퇴직금 계산기",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_Z2A5I0I2H0F4G0E9F2B9B5Z9A1Z9X7",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2025-03-07",
-"source": "이광희의원 등 14인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Z2A5I0I2H0F4G0E9F2B9B5Z9A1Z9X7&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증",
 "collected": "2026-10-28"
 },
 {
@@ -9996,20 +9828,6 @@
 "topic": "육아휴직"
 },
 {
-"id": "bill:PRC_U2U4S0T7S0S3Q1Y3Z2X0Y0W5X7V3D0",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2024-11-14",
-"source": "민홍철의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2U4S0T7S0S3Q1Y3Z2X0Y0W5X7V3D0&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_S2Z4A1Z1X1X4V1X1E0F4D5C0C6A2B8",
 "cat": "bill",
 "title": "국민연금법 일부개정법률안",
@@ -10080,20 +9898,6 @@
 "tool": "",
 "collected": "2026-10-28",
 "topic": "해고"
-},
-{
-"id": "bill:PRC_E2D4B1C0Y1X6V1U4V2D2B5A9Y9Z7H4",
-"cat": "bill",
-"title": "고용보험법 일부개정법률안",
-"date": "2024-11-11",
-"source": "강득구의원 등 12인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2D4B1C0Y1X6V1U4V2D2B5A9Y9Z7H4&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-10-28"
 },
 {
 "id": "bill:PRC_B2Z4A1Z0H3G1N1M3K4T5R1Q1P0P9Y0",
@@ -10567,20 +10371,6 @@
 "summary": "소관: 기후에너지환경노동위원회",
 "effDate": "",
 "stage": "본회의 대안반영폐기",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_U2T4U1S0T1R7R1Z2Y2Y0W4Y8W9W1E6",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2024-10-30",
-"source": "우재준의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2T4U1S0T1R7R1Z2Y2Y0W4Y8W9W1E6&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
 "stageChanged": false,
 "tool": "4대보험 차액",
 "collected": "2026-10-28"
@@ -11500,20 +11290,6 @@
 "tool": "",
 "collected": "2026-10-28",
 "topic": "퇴직금"
-},
-{
-"id": "bill:PRC_U2R4R0Z6W2W0E1D4C5H6D2C7L1K3H5",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2024-09-11",
-"source": "용혜인의원 등 17인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_U2R4R0Z6W2W0E1D4C5H6D2C7L1K3H5&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "휴직급여검증",
-"collected": "2026-10-28"
 },
 {
 "id": "bill:PRC_A2H4G0F6E2N0L1I4R5P4O4N3J4I8H2",
@@ -12759,20 +12535,6 @@
 "summary": "소관: 환경노동위원회",
 "effDate": "",
 "stage": "본회의 대안반영폐기",
-"stageChanged": false,
-"tool": "휴직급여검증",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_P2O4O0W7X1V2W1U3U5T5P2P9N5O5N5",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2024-07-18",
-"source": "최기상의원 등 16인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_P2O4O0W7X1V2W1U3U5T5P2P9N5O5N5&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
 "stageChanged": false,
 "tool": "휴직급여검증",
 "collected": "2026-10-28"

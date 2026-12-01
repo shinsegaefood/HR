@@ -620,34 +620,6 @@
 "collected": "2026-11-28"
 },
 {
-"id": "bill:PRC_1089AB3B40ED46FB93A113FC473E5A",
-"cat": "bill",
-"title": "최저임금법 일부개정법률안",
-"date": "2026-11-27",
-"source": "이건태의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1089AB3B40ED46FB93A113FC473E5A&ageFrom=22&ageTo=22",
-"summary": "",
-"effDate": "",
-"stage": "발의",
-"stageChanged": false,
-"tool": "",
-"collected": "2026-11-28"
-},
-{
-"id": "bill:PRC_D2E6C0D9Y2Z1Y1Y0W1V3V3D1E5C9D9",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2026-11-27",
-"source": "권칠승의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_D2E6C0D9Y2Z1Y1Y0W1V3V3D1E5C9D9&ageFrom=22&ageTo=22",
-"summary": "",
-"effDate": "",
-"stage": "발의",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-11-28"
-},
-{
 "id": "news:https://www.safetimes.co.kr/news/articleView.html?idxno=248008",
 "cat": "news",
 "title": "출산·육아휴직 부정 수급 130명 검찰 '송치'",
@@ -2784,20 +2756,6 @@
 "collected": "2026-11-19"
 },
 {
-"id": "bill:PRC_E77CF57B9EBD49C1BEEAC6F231E8F3",
-"cat": "bill",
-"title": "고용보험법 일부개정법률안",
-"date": "2026-11-17",
-"source": "최기상의원 등 13인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E77CF57B9EBD49C1BEEAC6F231E8F3&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-11-19"
-},
-{
 "id": "bill:PRC_C16EAE9B3A504BBE8B6707F6AB1096",
 "cat": "bill",
 "title": "국민건강보험법 일부개정법률안",
@@ -2819,20 +2777,6 @@
 "source": "이소희의원 등 10인",
 "url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_BC22A1B1F7B84ACDA248C06B8CE9C6&ageFrom=22&ageTo=22",
 "summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "4대보험 차액",
-"collected": "2026-11-19"
-},
-{
-"id": "bill:PRC_F5936FFE930B4AF6BD85A5560015F2",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-11-17",
-"source": "최기상의원 등 13인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_F5936FFE930B4AF6BD85A5560015F2&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
 "effDate": "",
 "stage": "위원회 심사",
 "stageChanged": true,
@@ -4016,20 +3960,6 @@
 "collected": "2026-11-14"
 },
 {
-"id": "bill:PRC_455DC3A315824160B133149967A347",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2026-11-12",
-"source": "박해철의원 등 10인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_455DC3A315824160B133149967A347&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "휴직급여검증",
-"collected": "2026-11-14"
-},
-{
 "id": "news:http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=124&in_cate2=0&gopage=1&bi_pidx=39716",
 "cat": "news",
 "title": "반년째 요지부동 ‘근로자 추정제’…법안은 제자리, 반대 목소리만 커...",
@@ -4363,20 +4293,6 @@
 "stage": "위원회 심사",
 "stageChanged": true,
 "tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-11-12"
-},
-{
-"id": "bill:PRC_A9642C0BFEFB4424B805A1B33FCE1B",
-"cat": "bill",
-"title": "남녀고용평등과 일·가정 양립 지원에 관한 법률 일부개정법률안",
-"date": "2026-11-10",
-"source": "이용우의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_A9642C0BFEFB4424B805A1B33FCE1B&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "휴직급여검증",
 "collected": "2026-11-12"
 },
 {
@@ -5479,34 +5395,6 @@
 "stage": "",
 "stageChanged": false,
 "tool": "",
-"collected": "2026-11-11"
-},
-{
-"id": "bill:PRC_7883E0E3065A4088940AB1FA808F92",
-"cat": "bill",
-"title": "고용보험법 일부개정법률안",
-"date": "2026-11-09",
-"source": "김형동의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_7883E0E3065A4088940AB1FA808F92&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-11-11"
-},
-{
-"id": "bill:PRC_1BF9A921A3BC442696C43A7656773F",
-"cat": "bill",
-"title": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 일부개정법률안",
-"date": "2026-11-09",
-"source": "김형동의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_1BF9A921A3BC442696C43A7656773F&ageFrom=22&ageTo=22",
-"summary": "소관: 기후에너지환경노동위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": true,
-"tool": "4대보험 차액",
 "collected": "2026-11-11"
 },
 {
