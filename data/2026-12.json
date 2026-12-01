@@ -154,6 +154,20 @@
 "collected": "2026-12-01"
 },
 {
+"id": "news:https://www.ggilbo.com/news/articleView.html?idxno=1196770",
+"cat": "news",
+"title": "충청 폐업 4년 새 10.3% 증가…\"못 받은 퇴직연금 챙겨야\"",
+"date": "2026-12-01",
+"source": "ggilbo.com",
+"url": "https://www.ggilbo.com/news/articleView.html?idxno=1196770",
+"summary": "사진=충청 폐업 4년 새 10.3% 증가…\"못 받은 퇴직연금 챙겨야\" 충청권에서 폐업 사업장이 늘면서 퇴직 노동자들의 미청구 퇴직연금 수령이 독려되고 있다. 1일…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-01"
+},
+{
 "id": "bill:PRC_1089AB3B40ED46FB93A113FC473E5A",
 "cat": "bill",
 "title": "최저임금법 일부개정법률안",
