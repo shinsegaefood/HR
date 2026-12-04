@@ -588,6 +588,48 @@
 "collected": "2026-12-04"
 },
 {
+"id": "news:https://www.obsnews.co.kr/news/articleView.html?idxno=1546055",
+"cat": "news",
+"title": "'최대 1조원' 서울버스 통상임금 첫 판결, 근로자 '승'",
+"date": "2026-12-04",
+"source": "obsnews.co.kr",
+"url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546055",
+"summary": "서울 시내버스 업계에 최대 1조 원의 임금 지급 부담을 안길 수 있는 통상임금 첫 1심 판결에서 재판부가 근로자의 손을 들어줬습니다. 판결이 확정되기 전에 임금 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-04"
+},
+{
+"id": "news:https://www.obsnews.co.kr/news/articleView.html?idxno=1546054",
+"cat": "news",
+"title": "통상임금 판결에…버스 필수공익사업론 재점화",
+"date": "2026-12-04",
+"source": "obsnews.co.kr",
+"url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546054",
+"summary": "[오세훈 / 서울시장(지난달 23일): 지하철과 마찬가지로 균형을 이루어서, 혹시라도 있을 수 있는 파업에 시민들의 예상되는 고생을 최소화할 수 있다….] 앞서 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-04"
+},
+{
+"id": "news:https://www.donga.com/news/Society/article/all/20261204/135144686/1",
+"cat": "news",
+"title": "버스기사 손 들어준 ‘통상임금’ 판결…“1인당 2776만원 더 줘야”",
+"date": "2026-12-04",
+"source": "donga.com",
+"url": "https://www.donga.com/news/Society/article/all/20261204/135144686/1",
+"summary": "서울 시내버스 기사들이 회사를 상대로 낸 통상임금 소송 1심에서 법원이 기사들의 손을 일부 들어줬다. 판결이 확정되면 서울 시내버스 64개 회사는 매년 1000억…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-04"
+},
+{
 "id": "news:https://www.fnnews.com/news/202612031522560649",
 "cat": "news",
 "title": "정부 지원 '근로시간 단축' 4곳 중 1곳은 임금 안 깎는 주4.5일제",
