@@ -560,6 +560,34 @@
 "collected": "2026-12-04"
 },
 {
+"id": "news:https://www.mt.co.kr/industry/2026/12/04/2026120413590157837",
+"cat": "news",
+"title": "아이메디텍, '가족친화인증' 획득…선택적 근로시간제 등 운영",
+"date": "2026-12-04",
+"source": "mt.co.kr",
+"url": "https://www.mt.co.kr/industry/2026/12/04/2026120413590157837",
+"summary": "회사는 임신기 근로시간 단축, 출산전후휴가, 육아휴직, 난임치료휴가 등 생애주기별 출산·육아 지원 제도를 운영 중이다. 특히 선택적 근로시간제를 기반으로 핵심 근…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-04"
+},
+{
+"id": "news:https://www.donga.com/news/Economy/article/all/20261204/135145978/1",
+"cat": "news",
+"title": "산은 해킹 정황…퇴직연금 고객 정보 유출 가능성",
+"date": "2026-12-04",
+"source": "donga.com",
+"url": "https://www.donga.com/news/Economy/article/all/20261204/135145978/1",
+"summary": "4일 산업은행은 전날 퇴직연금·뱅킹 시스템에서 비정상적인 외부 접근 정황을 확인하고 인터넷 프로토콜(IP) 차단 등 긴급 보안 조치를 했다고 밝혔다. 산업은행은 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-04"
+},
+{
 "id": "news:https://www.fnnews.com/news/202612031522560649",
 "cat": "news",
 "title": "정부 지원 '근로시간 단축' 4곳 중 1곳은 임금 안 깎는 주4.5일제",
