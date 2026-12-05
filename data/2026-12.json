@@ -112,6 +112,20 @@
 "collected": "2026-12-05"
 },
 {
+"id": "news:https://weekly.hankooki.com/news/articleView.html?idxno=7197425",
+"cat": "news",
+"title": "기금형 퇴직연금 도입 논의…국민연금공단 참여·민간 금융사 경쟁 쟁점",
+"date": "2026-12-05",
+"source": "weekly.hankooki.com",
+"url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197425",
+"summary": "지난 4일 서울 영등포구 여의도 국회의원회관 제9간담회의실에서 열린 '기금형 퇴직연금 도입 쟁점과 공공의 역할' 토론회 참석자들이 기념촬영을 하고 있다. 사진=국…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-05"
+},
+{
 "id": "bill:PRC_160FC40A2AE54BD2835AAF5E564D0A",
 "cat": "bill",
 "title": "국민연금법 일부개정법률안",
