@@ -154,6 +154,48 @@
 "collected": "2026-12-06"
 },
 {
+"id": "news:https://www.m-i.kr/news/articleView.html?idxno=2027296",
+"cat": "news",
+"title": "[기획]65세 정년연장 단계별 추진…세대교체·인건비·청년고용 등 연쇄...",
+"date": "2026-12-06",
+"source": "m-i.kr",
+"url": "https://www.m-i.kr/news/articleView.html?idxno=2027296",
+"summary": "통상 임금이 높은 장기근속자가 퇴직하고 신입이 들어오면 기업의 인건비 부담은 줄어드는 효과가 있다. 정년이 늦춰지면 이런 효과가 뒤로 밀리고 고임금 구간은 길어질…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-06"
+},
+{
+"id": "news:https://www.nocutnews.co.kr/news/6617661?utm_source=naver&utm_medium=article&utm_campaign=20261206125624",
+"cat": "news",
+"title": "학교 피습 대책 '배움터지킴이'…최저임금도 못 받아",
+"date": "2026-12-06",
+"source": "nocutnews.co.kr",
+"url": "https://www.nocutnews.co.kr/news/6617661?utm_source=naver&utm_medium=article&utm_campaign=20261206125624",
+"summary": "학교 안전을 맡는 배움터지킴이(학교안전지킴이)의 활동비가 시간당 최저임금에도 못 미치는 것으로 나타났다. 교육부는 최근 세종시 한 중학교에서 발생한 피습 사건 이…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-06"
+},
+{
+"id": "news:https://www.m-i.kr/news/articleView.html?idxno=2027270",
+"cat": "news",
+"title": "[기획]정년연장 연내 처리 가닥..재계, 부작용 우려 강력 반발",
+"date": "2026-12-06",
+"source": "m-i.kr",
+"url": "https://www.m-i.kr/news/articleView.html?idxno=2027270",
+"summary": "정년 상향 속도가 더뎌 퇴직 후 연금을 받기까지의 소득 공백이 남고, 임금체계 특례가 처우 후퇴의 통로가 될 수 있다는 것이다. 재계에는 과도한 의무가, 노동계에…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-06"
+},
+{
 "id": "news:https://biz.heraldcorp.com/article/10960143?ref=naver",
 "cat": "news",
 "title": "서울버스 통상임금 기준 209시간 인정한 법원…“기존 노사합의 따라야...",
