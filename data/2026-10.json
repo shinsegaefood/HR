@@ -1661,20 +1661,6 @@
 "mst": "290841"
 },
 {
-"id": "bill:PRC_B2J6I0I9G1H4G0G8C5C5B3Z6Z8Y8Z0",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2026-09-28",
-"source": "이만희의원 등 11인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_B2J6I0I9G1H4G0G8C5C5B3Z6Z8Y8Z0&ageFrom=22&ageTo=22",
-"summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_G2E6F0D9E1A4Y0Y8X5Y5W1E3E1D8D5",
 "cat": "bill",
 "title": "국민연금법 일부개정법률안",
@@ -1875,20 +1861,6 @@
 "collected": "2026-10-28"
 },
 {
-"id": "bill:PRC_C2D6B0X8Y2W0W1V4V3U0V1C4D2B1Z9",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2026-08-25",
-"source": "백종헌의원 등 12인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_C2D6B0X8Y2W0W1V4V3U0V1C4D2B1Z9&ageFrom=22&ageTo=22",
-"summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
-},
-{
 "id": "bill:PRC_O2M6N0L8K0K5G0G9E4F5E1E6D3K9L6",
 "cat": "bill",
 "title": "국민건강보험법 일부개정법률안",
@@ -1959,20 +1931,6 @@
 "collected": "2026-10-28",
 "reason": "[일부개정]\n◇ 개정이유 및 주요내용\n배우자 출산휴가를 배우자 출산전후휴가로 확대ㆍ변경하고, 배우자 유산ㆍ사산휴가를 신설하며, 근로자가 자녀의 방학ㆍ질병 등의 사유로 1주 또는 2주 기간의 단기 육아휴직을 사용할 수 있도록 하는 등의 내용으로 「남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률」이 개정되고, 배우자 유산ㆍ사산휴가 또는 단기 육아휴직을 사용한 피보험자를 급여 지원 대상에 추가하는 등의 내용으로 「고용보험법」이 개정(법률 제21372호, 2026. 2. 19. 공포, 8. 20. 시행, 법률 제21473호, 2026. 3. 17. 공포, 9. 18. 시행)됨에 따라, 배우자 출산휴가의 변경 사항과 새로 도입된 배우자 유산ㆍ사산휴가 및 단기 육아휴직 관련 내용을 출산육아기 고용안정장려금의 신청 및 육아휴직 급여의 신청 등 관련 규정 및 서식에 반영하는 한편, 그 밖에 현행 제도의 운영상 나타난 일부 미비점을 개선ㆍ보완하려는 것임.",
 "mst": "288723"
-},
-{
-"id": "bill:PRC_E2C6D0Y8Z0X5W1W0V2V8D3E3C4D1B6",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2026-08-18",
-"source": "박지원의원 등 12인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_E2C6D0Y8Z0X5W1W0V2V8D3E3C4D1B6&ageFrom=22&ageTo=22",
-"summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
-"collected": "2026-10-28"
 },
 {
 "id": "law:288717",
@@ -2185,20 +2143,6 @@
 "stage": "위원회 심사",
 "stageChanged": false,
 "tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_Q2P6X0X7V2W4U1V1T4B3C0A7B1Z0A9",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2026-07-24",
-"source": "이수진의원 등 14인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_Q2P6X0X7V2W4U1V1T4B3C0A7B1Z0A9&ageFrom=22&ageTo=22",
-"summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
 "collected": "2026-10-28"
 },
 {
@@ -6361,20 +6305,6 @@
 "stage": "본회의 대안반영폐기",
 "stageChanged": false,
 "tool": "휴직급여검증, 4대보험 차액",
-"collected": "2026-10-28"
-},
-{
-"id": "bill:PRC_X2X5V0U7V0T4T1B4C5A0B0Z4Y4Y7N0",
-"cat": "bill",
-"title": "국민건강보험법 일부개정법률안",
-"date": "2025-08-05",
-"source": "한창민의원 등 13인",
-"url": "http://likms.assembly.go.kr/bill/billDetail.do?billId=PRC_X2X5V0U7V0T4T1B4C5A0B0Z4Y4Y7N0&ageFrom=22&ageTo=22",
-"summary": "소관: 보건복지위원회",
-"effDate": "",
-"stage": "위원회 심사",
-"stageChanged": false,
-"tool": "4대보험 차액",
 "collected": "2026-10-28"
 },
 {
