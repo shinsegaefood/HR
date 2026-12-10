@@ -182,6 +182,20 @@
 "collected": "2026-12-10"
 },
 {
+"id": "news:https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563938",
+"cat": "news",
+"title": "한준호 “육아휴직 수당 반납…불법인지 몰랐다”",
+"date": "2026-12-10",
+"source": "ichannela.com",
+"url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563938",
+"summary": "육아휴직 중 유학, 불법인지 몰랐다며 수당을 반납하겠다고 했습니다. 싱가포르 비하발언도 사과했는데, 여당 소속 위원장, 다른 나라에도 사과를 유도했습니다. 김민곤…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-10"
+},
+{
 "id": "bill:PRC_T2T6R0S2A2B4Z1A6Y1Y5W1X5T5R7S0",
 "cat": "bill",
 "title": "근로기준법 일부개정법률안",
