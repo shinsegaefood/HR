@@ -112,6 +112,34 @@
 "collected": "2026-12-11"
 },
 {
+"id": "news:https://www.wikitree.co.kr/articles/1182379",
+"cat": "news",
+"title": "“60→65세 정년 연장, 찬성? 반대?” 1003명에게 묻자… 무려 70%가 ‘이...",
+"date": "2026-12-11",
+"source": "wikitree.co.kr",
+"url": "https://www.wikitree.co.kr/articles/1182379",
+"summary": "찬성 쪽 7%는 퇴직 후 연금을 받기 전까지의 소득 공백을 메워야 한다는 논리를 폈고, 반대 쪽 2%는 '연금 수령이 더 늦어질 것 같아서'를 이유로 들었다. 정…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-11"
+},
+{
+"id": "news:https://www.hankookilbo.com/news/article/A2026121117360004313?did=NA",
+"cat": "news",
+"title": "2026한국광고대상 최우수상 - 퇴직연금의 우수한 경쟁력을 ‘답 하나’...",
+"date": "2026-12-11",
+"source": "hankookilbo.com",
+"url": "https://www.hankookilbo.com/news/article/A2026121117360004313?did=NA",
+"summary": "‘하나의 연금이 격차를 만든다’라는 키 메시지를 중심으로 하나은행 퇴직연금의 차별화된 경쟁력을 전달하는 광고 캠페인을 전개했습니다. 일관된 메시지를 바탕으로 영상…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-11"
+},
+{
 "id": "bill:PRC_6B2A51E2E9084259B2DB946F6711D4",
 "cat": "bill",
 "title": "국민연금법 일부개정법률안",
