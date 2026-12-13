@@ -168,6 +168,20 @@
 "collected": "2026-12-13"
 },
 {
+"id": "news:https://news.ifm.kr/news/articleView.html?idxno=487100",
+"cat": "news",
+"title": "정년 65세, 누구를 위한 연장인가…청년 일자리와 노후 소득 사이의 계...",
+"date": "2026-12-13",
+"source": "news.ifm.kr",
+"url": "https://news.ifm.kr/news/articleView.html?idxno=487100",
+"summary": "60세에 직장에서 퇴직하면 국민연금을 받기까지 길게는 5년 동안 근로소득도, 연금소득도 없이 생활해야 할 수 있습니다. 이른바 '소득 공백'이라고 부르는 문제입니…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-13"
+},
+{
 "id": "news:https://www.autodaily.co.kr/news/articleView.html?idxno=602978",
 "cat": "news",
 "title": "HJ중공업 직원 330명, 회사에 182억 통상임금 소송 제기",
