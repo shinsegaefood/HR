@@ -350,6 +350,48 @@
 "collected": "2026-12-14"
 },
 {
+"id": "news:http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261215.22011004694",
+"cat": "news",
+"title": "내년 선원 최저임금 3.7% 인상…勞 반발",
+"date": "2026-12-14",
+"source": "kookje.co.kr",
+"url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261215.22011004694",
+"summary": "- 해수부, 월 279만4250원 확정 - 선원노련 “노사합의 없이 진행” 해양수산부가 선원 노동계의 반발에도 내년도 선원 최저임금 인상률을 육상근로자와 같은 3…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-14"
+},
+{
+"id": "news:https://www.cnbizm.com/news/articleView.html?idxno=324847",
+"cat": "news",
+"title": "동작문화재단, 가족친화기업 재인증 획득...유연근무제, 남녀 육아휴직...",
+"date": "2026-12-14",
+"source": "cnbizm.com",
+"url": "https://www.cnbizm.com/news/articleView.html?idxno=324847",
+"summary": "재단은 임직원의 일·가정 양립을 위해 육아휴직, 배우자 출산휴가, 임신기 근로시간 단축, 가족돌봄휴직 등 다양한 가족친화제도를 운영하고 있다. 이와 함께 직원 자…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-14"
+},
+{
+"id": "news:https://www.ggilbo.com/news/articleView.html?idxno=1199441",
+"cat": "news",
+"title": "65세 정년연장 갈등 격화…연내 입법 불투명",
+"date": "2026-12-14",
+"source": "ggilbo.com",
+"url": "https://www.ggilbo.com/news/articleView.html?idxno=1199441",
+"summary": "실제로 국가데이터처의 지난 5월 고령층 부가조사에 따르면 55~79세 인구 1701만7000명 중 69.2%가 평균 73.6세까지 근로를 희망했으나 취업 경험자의…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-14"
+},
+{
 "id": "news:https://www.viva100.com/article/20261213500446",
 "cat": "news",
 "title": "[인사] 고용노동부 외",
