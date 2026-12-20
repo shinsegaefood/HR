@@ -70,6 +70,20 @@
 "collected": "2026-12-20"
 },
 {
+"id": "news:https://www.hankyung.com/article/2026121767486",
+"cat": "news",
+"title": "\"전문가가 알아서 굴려준다\"…퇴직연금 '운용 경쟁' 시대 [김연지의 연...",
+"date": "2026-12-20",
+"source": "hankyung.com",
+"url": "https://www.hankyung.com/article/2026121767486",
+"summary": "[편집자주] 퇴직연금 시장에 전문가가 적립금을 모아 굴리는 '기금형' 도입이 추진된다. 가입자가 금융상품을 고르고 관리하던 부담을 덜어주자는 취지다. 금융회사들도…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-20"
+},
+{
 "id": "news:https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743378&ref=A",
 "cat": "news",
 "title": "경남 육아휴직 사용률 37.3%…전국 두 번째로 낮아",
