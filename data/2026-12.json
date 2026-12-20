@@ -84,6 +84,20 @@
 "collected": "2026-12-20"
 },
 {
+"id": "news:https://www.news2day.co.kr/article/20261220500029",
+"cat": "news",
+"title": "법정 정년 65세 연장 추진...청년 채용 위축·기업 부담 우려",
+"date": "2026-12-20",
+"source": "news2day.co.kr",
+"url": "https://www.news2day.co.kr/article/20261220500029",
+"summary": "민주당, 2037년까지 단계적 연장 법안 발의...노사 이견 지속 퇴직·연금 수령 간 소득 공백 해소 취지...임금체계 개편 과제 청년 고용률 31개월 연속 하락…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-20"
+},
+{
 "id": "news:https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743378&ref=A",
 "cat": "news",
 "title": "경남 육아휴직 사용률 37.3%…전국 두 번째로 낮아",
