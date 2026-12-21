@@ -98,6 +98,48 @@
 "collected": "2026-12-21"
 },
 {
+"id": "news:https://www.kbiznews.co.kr/news/articleView.html?idxno=200071",
+"cat": "news",
+"title": "정년연장 입법에 앞서 中企 고용 여력부터 살펴야",
+"date": "2026-12-21",
+"source": "kbiznews.co.kr",
+"url": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200071",
+"summary": "매출은 좀처럼 늘지 않는데 각종 비용은 오르고, 해마다 인상되는 최저임금에 직원 한 명의 고용을 유지하는 것조차 고민해야 하는 것이 영세 중소기업과 소상공인의 현…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-21"
+},
+{
+"id": "news:https://www.goodkyung.com/news/articleView.html?idxno=294678",
+"cat": "news",
+"title": "與 전현희 \"정년 연장, 모든 세대 함께 살아갈 해법 찾아야\"",
+"date": "2026-12-21",
+"source": "goodkyung.com",
+"url": "https://www.goodkyung.com/news/articleView.html?idxno=294678",
+"summary": "전 의원은 \"특히 정년과 국민연금 수급 개시 연령 사이에 발생하는 소득 공백은 반드시 해결해야 할 과제\"라며 \"퇴직 후 연금을 받기까지 생계의 불안과 경제적 어려…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-21"
+},
+{
+"id": "news:https://www.ntoday.co.kr/news/articleView.html?idxno=131843",
+"cat": "news",
+"title": "전현희 \"정년연장, 한 세대 희생 아닌 모든 세대 상생 해법 찾아야\"",
+"date": "2026-12-21",
+"source": "ntoday.co.kr",
+"url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131843",
+"summary": "전 의원은 \"퇴직 후 연금을 받기까지 생계의 불안과 경제적 어려움을 개인에게 고스란히 떠넘겨서는 안 된다\"며 정년 연장과 연금 수급 연령의 조화를 통해 안정적인 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-21"
+},
+{
 "id": "news:https://magazine.hankyung.com/business/article/202612200695b",
 "cat": "news",
 "title": "최저임금 오르면 일자리 줄어들까…16년치 데이터 분석해 보니",
