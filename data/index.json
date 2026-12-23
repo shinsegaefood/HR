@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-22 13:20",
- "today": "2026-12-22",
+ "lastRun": "2026-12-23 10:21",
+ "today": "2026-12-23",
  "firstRun": false,
  "backfillDate": "2026-10-28",
  "months": [
@@ -8,23 +8,23 @@
   "2026-11.json",
   "2026-10.json"
  ],
- "total": 2486,
- "added": 9,
- "stageChanged": 0,
+ "total": 2502,
+ "added": 16,
+ "stageChanged": 2,
  "status": {
-  "의안": "정상 791건",
-  "법령": "정상 30건",
-  "시행예정": "정상 36건",
-  "고시": "정상 16건",
-  "판례": "정상 521건",
-  "뉴스": "정상 23건"
+  "의안": "정상 792건",
+  "법령": "실패: HTTP Error 404: Not Found",
+  "시행예정": "실패: HTTP Error 404: Not Found",
+  "고시": "실패: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "판례": "실패: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "뉴스": "정상 18건"
  },
  "lastOk": {
-  "의안": "2026-12-22 13:20",
+  "의안": "2026-12-23 10:21",
   "법령": "2026-12-22 13:20",
   "시행예정": "2026-12-22 13:20",
   "고시": "2026-12-22 13:20",
   "판례": "2026-12-22 13:20",
-  "뉴스": "2026-12-22 13:20"
+  "뉴스": "2026-12-23 10:21"
  }
 }
