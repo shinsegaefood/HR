@@ -168,6 +168,34 @@
 "collected": "2026-12-23"
 },
 {
+"id": "news:https://www.straightnews.co.kr/news/articleView.html?idxno=318388",
+"cat": "news",
+"title": "\"실효성 있는 수탁자 책임이 중요\"…기금형 퇴직연금 확대",
+"date": "2026-12-23",
+"source": "straightnews.co.kr",
+"url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318388",
+"summary": "퇴직금 체불을 막기 위해 2030년까지 모든 사업장의 퇴직급여 사외적립을 의무화하고, 전문 수탁법인이 근로자의 적립금을 모아 운용하는 기금형 퇴직연금을 확대하는 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-23"
+},
+{
+"id": "news:https://www.goodnews1.com/news/articleView.html?idxno=467879",
+"cat": "news",
+"title": "퇴직금 체불 막는다…2030년까지 퇴직급여 사외적립 추진",
+"date": "2026-12-23",
+"source": "goodnews1.com",
+"url": "https://www.goodnews1.com/news/articleView.html?idxno=467879",
+"summary": "올해 2월 노사정 공동선언과 지난 10월 관계부처 합동으로 발표한 '퇴직연금 기능강화 방안'의 입법 과제를 한데 모았다. 개정안은 현행 10개 장·68개 조문을 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-23"
+},
+{
 "id": "bill:PRC_P2N6O0W9U1V5T1U0S1T5B2Z8Z7Y8Z4",
 "cat": "bill",
 "title": "국민건강보험법 일부개정법률안",
