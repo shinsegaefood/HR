@@ -42,6 +42,20 @@
 "collected": "2026-12-24"
 },
 {
+"id": "news:https://www.newsis.com/view/NISX20261224_0003922805",
+"cat": "news",
+"title": "육아휴직자 2년 새 2배로…시큐아이 김태욱 상무, 국무총리 표창",
+"date": "2026-12-24",
+"source": "newsis.com",
+"url": "https://www.newsis.com/view/NISX20261224_0003922805",
+"summary": "이 회사는 2년 새 육아휴직자 수가 2배로 늘었으며 지난해 육아휴직자 10명 중 6명은 남성이었다. 시큐아이는 김태욱 피플팀장(상무)이 지난 23일 서울 영등포구…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-24"
+},
+{
 "id": "bill:PRC_5CCA2C7EC100421D999E7416A729E9",
 "cat": "bill",
 "title": "고용보험법 일부개정법률안",
