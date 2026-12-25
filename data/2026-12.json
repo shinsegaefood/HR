@@ -70,6 +70,48 @@
 "collected": "2026-12-25"
 },
 {
+"id": "news:http://www.breaknews.com/1264101",
+"cat": "news",
+"title": "[인사] 국민연금공단",
+"date": "2026-12-25",
+"source": "breaknews.com",
+"url": "http://www.breaknews.com/1264101",
+"summary": "전병호 △4대사회보험정보연계센터장 권오석 △AI융합혁신단장 김기범 ◇ 지역본부장 전보 △서울북부지역본부장 최동식 △서울남부지역본부장 김덕훈...",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-25"
+},
+{
+"id": "news:https://view.asiae.co.kr/article/2026122512211747081",
+"cat": "news",
+"title": "국민연금 김성주 \"땅덩어리 작아 2시간이면 어디든 간다\" 지방이전 지지",
+"date": "2026-12-25",
+"source": "view.asiae.co.kr",
+"url": "https://view.asiae.co.kr/article/2026122512211747081",
+"summary": "뉴욕(글로벌 금융), 보스턴(자산운용·퇴직연금), 시카고(파생상품), 샌프란시스코·실리콘밸리(벤처투자), 샬럿(상업금융), 오마하(장기 가치투자) 등을 사례로 제…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-25"
+},
+{
+"id": "news:https://www.aptn.co.kr/news/articleView.html?idxno=113570",
+"cat": "news",
+"title": "\"근속 1년 미만 근로자도 퇴직금 제도 적용토록\"",
+"date": "2026-12-25",
+"source": "aptn.co.kr",
+"url": "https://www.aptn.co.kr/news/articleView.html?idxno=113570",
+"summary": "개정안 주요 내용은 ▲1년 미만 근속 근로자에 퇴직금제도 적용 ▲기금형 퇴직연금 운영방법 신설 등이다. 현행 퇴직연금제도는 1년 이상 계속 근로한 근로자에 한해 …",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-25"
+},
+{
 "id": "news:https://www.koreatimes.com/article/11636677?utm_source=naver",
 "cat": "news",
 "title": "새해 달라지는 가주 노동법... 더 깐깐해진다",
