@@ -389,6 +389,20 @@
 "collected": "2026-12-31"
 },
 {
+"id": "news:http://www.4th.kr/news/articleView.html?idxno=2125303",
+"cat": "news",
+"title": "출산하면 최대 2천만원·결혼하면 100만원…18세 첫 국민연금 국가 부담",
+"date": "2026-12-31",
+"source": "4th.kr",
+"url": "http://www.4th.kr/news/articleView.html?idxno=2125303",
+"summary": "연차유급휴가 분할 사용제도를 도입하고 중소기업퇴직연금기금제도 가입 대상도 확대한다. 직장인 점심 식사비를 지원하는 '든든한 점심밥' 사업의 지원기간을 확대하고 참…",
+"effDate": "",
+"stage": "",
+"stageChanged": false,
+"tool": "",
+"collected": "2026-12-31"
+},
+{
 "id": "bill:PRC_01EEBCB51CA54DCFADCED11B54C2A6",
 "cat": "bill",
 "title": "고용보험법 일부개정법률안",
